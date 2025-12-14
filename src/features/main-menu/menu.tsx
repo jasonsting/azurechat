@@ -7,6 +7,7 @@ import {
   PanelLeftClose,
   PanelRightClose,
   Triangle,
+  Wallet,
 } from "lucide-react";
 import Link from "next/link";
 import { ThemeToggle } from "../theme/theme-toggle";
@@ -60,6 +61,15 @@ export const MainMenu = () => {
         ) : (
           <></>
         )}
+        <Button
+          asChild
+          className="rounded-full w-[40px] h-[40px] p-2 text-primary"
+          variant={"outline"}
+        >
+          <Link href="/budget" title="Home budget">
+            <Wallet />
+          </Link>
+        </Button>
         <Button
           asChild
           className="rounded-full w-[40px] h-[40px] p-2 text-primary"

@@ -1,7 +1,7 @@
 import { getToken } from "next-auth/jwt";
 import { NextRequest, NextResponse } from "next/server";
 
-const requireAuth: string[] = ["/chat", "/api","/reporting", "/unauthorized"];
+const requireAuth: string[] = ["/chat", "/api", "/reporting", "/unauthorized", "/budget"];
 const requireAdmin: string[] = ["/reporting"];
 
 
@@ -35,4 +35,4 @@ export async function middleware(request: NextRequest) {
 }
 
 // note that middleware is not applied to api/auth as this is required to logon (i.e. requires anon access)
-export const config = { matcher: ["/chat/:path*", "/reporting/:path*", "/api/chat:path*"] };
+export const config = { matcher: ["/chat/:path*", "/reporting/:path*", "/budget/:path*", "/api/chat:path*"] };
